@@ -1,7 +1,7 @@
 import plateauSVG from './plateau.svg';
 
 // Model URL
-const MODEL_URL = 'https://mini-tokyo.appspot.com/plateau-models.geojson';
+const MODEL_URL = 'https://api.minitokyo3d.com/plateau-models.geojson';
 
 // GSI Ortho URL
 const GSI_ORTHO_URL = 'https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg';
