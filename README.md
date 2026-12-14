@@ -38,7 +38,7 @@ The plugin accepts the following options.
 
 ## About Data
 
-The data for this visualization are sourced from [PLATEAU-3DTiles](https://github.com/Project-PLATEAU/plateau-streaming-tutorial/blob/main/3d-tiles/plateau-3dtiles-streaming.md) and [PLATEAU-Ortho](https://github.com/Project-PLATEAU/plateau-streaming-tutorial/blob/main/ortho/plateau-ortho-streaming.md) from the Project PLATEAU.
+The data for this visualization are sourced from [PLATEAU-3DTiles](https://docs.plateauview.mlit.go.jp/datasets/3d-tiles/) and [PLATEAU-Ortho](https://docs.plateauview.mlit.go.jp/datasets/ortho/) from the Project PLATEAU.
 
 ## How to Build
 

@@ -10,7 +10,7 @@ const GSI_ORTHO_URL = 'https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x
 const GSI_ORTHO_ATTRIBUTION = '<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院</a>';
 
 // PLATEAU Ortho URL
-const PLATEAU_ORTHO_URL = 'https://api.plateauview.mlit.go.jp/tiles/plateau-ortho-2023/{z}/{x}/{y}.png';
+const PLATEAU_ORTHO_URL = 'https://tile.plateauview.mlit.go.jp/tiles/plateau-ortho-2024/{z}/{x}/{y}.png';
 
 // PLATEAU Ortho Attribution
 const PLATEAU_ORTHO_ATTRIBUTION = '<a href="https://www.mlit.go.jp/plateau/">国土交通省Project PLATEAU</a>';
